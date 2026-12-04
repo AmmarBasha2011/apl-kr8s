@@ -1,0 +1,20 @@
+{
+  "name": "kr8s",
+  "package": "kr8s",
+  "version": "1.0.0",
+  "title": "مكتبة kr8s — مكتبة kr8s للغة APL للغة APL",
+  "description": "مكتبة kr8s للغة APL. كلمات عربية للغة APL تلف حزمة kr8s.",
+  "entry": "kr8s_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kr8s"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kr8s"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kr8s"
+}
